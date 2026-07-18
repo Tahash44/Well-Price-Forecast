@@ -5,12 +5,12 @@
 - [x] Set up base template with Persian RTL layout
 - [x] Create `ml/` and `data/` folder skeleton
 - [x] Set up `.gitignore` (exclude dataset files and model artifacts)
-- [ ] Build `WellInputForm` with placeholder fields
-- [ ] Build `form.html` (Persian, RTL)
-- [ ] Build `result.html` (Persian, RTL) — show price + range (with fake/hardcoded data for now)
-- [ ] Create `PredictionRecord` model + migration
-- [ ] Register `PredictionRecord` in Django Admin
-- [ ] Wire up view + URL routing, end-to-end clickable flow with fake result
+- [x] Build `WellInputForm` with placeholder fields
+- [x] Build `form.html` (Persian, RTL)
+- [x] Build `result.html` (Persian, RTL) — show price + range (with fake/hardcoded data for now)
+- [x] Create `PredictionRecord` model + migration
+- [x] Register `PredictionRecord` in Django Admin
+- [x] Wire up view + URL routing, end-to-end clickable flow with fake result
 
 ## Medium Priority (Blocked — waiting on dataset)
 - [ ] Finalize feature columns in `ml/features.py` once real data arrives

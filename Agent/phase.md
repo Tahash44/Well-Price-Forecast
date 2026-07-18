@@ -10,14 +10,14 @@ Tasks:
 - [x] Set up `.gitignore` (exclude `data/*.csv`, `ml/artifacts/*.pkl`, local settings/secrets)
 
 ## Phase 1: Static Form Skeleton (No ML yet)
-Status: Not Started
+Status: Complete
 
 Tasks:
-- [ ] Build `WellInputForm` with placeholder fields (from `requirements.md`)
-- [ ] Build `form.html` and `result.html` templates (Persian, RTL)
-- [ ] Wire up view + URL routing (form submits, shows a fake/hardcoded result)
-- [ ] `PredictionRecord` model + migration (with placeholder fields)
-- [ ] Register `PredictionRecord` in Django Admin
+- [x] Build `WellInputForm` with placeholder fields (from `requirements.md`)
+- [x] Build `form.html` and `result.html` templates (Persian, RTL)
+- [x] Wire up view + URL routing (form submits, shows a fake/hardcoded result)
+- [x] `PredictionRecord` model + migration (with placeholder fields)
+- [x] Register `PredictionRecord` in Django Admin
 
 > Goal of this phase: have a fully clickable app end-to-end, without a real model, so the UI/data flow is proven before ML work starts.
 
