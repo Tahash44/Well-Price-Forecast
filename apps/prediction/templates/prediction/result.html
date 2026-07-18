@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}نتیجه‌ی پیش‌بینی{% endblock %}
+
+{% block content %}
+    <div class="result-box">
+        <p>قیمت پیشنهادی:</p>
+        <p class="price">{{ record.predicted_price|floatformat:0 }} تومان</p>
+        <p class="range">
+            بازه: {{ record.predicted_price_low|floatformat:0 }} تا
+            {{ record.predicted_price_high|floatformat:0 }} تومان
+        </p>
+        <p>سطح اطمینان: {{ record.confidence_note }}</p>
+        <p style="font-size: 0.8rem; color: #999; margin-top: 1rem;">
+            توجه: این یک نتیجه‌ی نمایشی است (فاز ۱ پروژه) و بر اساس مدل واقعی
+            محاسبه نشده است.
+        </p>
+    </div>
+
+    <p style="text-align: center; margin-top: 1.5rem;">
+        <a href="{% url 'predict' %}">پیش‌بینی جدید</a>
+    </p>
+{% endblock %}

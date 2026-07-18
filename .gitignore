@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+media/
+
+# Dataset & trained model artifacts (never committed — see architecture.md)
+data/*.csv
+data/*.xlsx
+ml/artifacts/*.pkl
+
+# Keep folder structure even though contents are ignored
+!data/.gitkeep
+!ml/artifacts/.gitkeep
+
+# Environment variables
+.env
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}فرم پیش‌بینی قیمت چاه{% endblock %}
+
+{% block content %}
+    <p>مشخصات چاه را وارد کنید تا قیمت تخمینی و بازه‌ی آن نمایش داده شود.</p>
+
+    <form method="post" novalidate>
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">محاسبه قیمت</button>
+    </form>
+{% endblock %}
